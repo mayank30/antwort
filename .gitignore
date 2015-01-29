@@ -3,3 +3,5 @@
 _site
 server
 /.bundle
+config.bat
+node_modules
